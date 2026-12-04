@@ -15,7 +15,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
   <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-  <link rel="stylesheet" href="style.css?v=1.6.8">
+  <link rel="stylesheet" href="style.css?v=1.7.1">
 </head>
 
 <body>
@@ -62,7 +62,7 @@
             </svg></a>
         </div>
         <p class="hero-meta reveal">Windows 10 (2004 以降) / Windows 11 | 64 ビット | バージョン <span class="mono"
-            data-version>1.6.8</span></p>
+            data-version>1.7.1</span></p>
       </div>
     </section>
 
@@ -423,6 +423,10 @@
             <dd>Bluetooth RFCOMM で接続・承認<br>ファイルは常に Wi-Fi Direct で高速転送 (接続直後に切り替えて切断まで維持。Wi-Fi Direct が使えない時は送信を中止してお知らせ)<br>設定画面の「通信経路と転送速度」で「省電力」(大きいファイルの時だけ Wi-Fi Direct) や「Bluetooth のみ」も選べます</dd>
           </div>
           <div class="reveal">
+            <dt>遠隔共有 (オプション)</dt>
+            <dd>パソコン版 Google ドライブ等の共有フォルダを介した暗号化送受信 (初期設定は OFF)<br>設定画面で共有フォルダと共通の合言葉を設定すると、離れた別ネットワークの PC ともやり取りできます (相手がオフラインの間に置いておくことも可能)<br><span class="muted">送信前に AES-256-GCM で暗号化してからフォルダへ置くため、クラウド側にファイルの中身は読まれません。</span></dd>
+          </div>
+          <div class="reveal">
             <dt>常駐表示</dt>
             <dd>ミニカプセル 430 - 470 x 44 / 3 連リング 330 x 175 / フローティングオーブ (直径 78 px)<br>画面の上端・下端へスナップ配置、位置を記憶 (オーブはドラッグ移動と画面端への吸着)<br>完全自動隠蔽: 使わない時は完全に隠れ、画面の上端に触れると表示 (マルチモニター対応)<br>カラーテーマ 13 色</dd>
           </div>
@@ -489,15 +493,15 @@
               </div>
               <div>
                 <dt>バージョン</dt>
-                <dd class="mono" data-version>1.6.8</dd>
+                <dd class="mono" data-version>1.7.1</dd>
               </div>
               <div>
                 <dt>サイズ</dt>
-                <dd class="mono" id="dlSizeStandard">73.1 MB (76,628,055 バイト)</dd>
+                <dd class="mono" id="dlSizeStandard">73.1 MB (76,640,034 バイト)</dd>
               </div>
               <div>
                 <dt>SHA-256</dt>
-                <dd class="mono hash" id="dlHashStandard">df10be9d9c3b2223dc66e7840d2524fce4b63ee501c451e7199023578386680a</dd>
+                <dd class="mono hash" id="dlHashStandard">7249b5814e3d0aacc4513c409b0596f9f68bcec1c062db94cba618e9ba3c264e</dd>
               </div>
             </dl>
           </article>
@@ -525,15 +529,15 @@
               </div>
               <div>
                 <dt>バージョン</dt>
-                <dd class="mono" data-version>1.6.8</dd>
+                <dd class="mono" data-version>1.7.1</dd>
               </div>
               <div>
                 <dt>サイズ</dt>
-                <dd class="mono" id="dlSizeGesture">178.3 MB (186,971,503 バイト)</dd>
+                <dd class="mono" id="dlSizeGesture">178.3 MB (186,983,474 バイト)</dd>
               </div>
               <div>
                 <dt>SHA-256</dt>
-                <dd class="mono hash" id="dlHashGesture">ec6da96043e5a1438ba13e8d74933f1958ab0737b116294baef5749c1d4cb6f8</dd>
+                <dd class="mono hash" id="dlHashGesture">2e99fefbea6dd91865ff8a24d64ba688df2057e8614561272e8488631b39e516</dd>
               </div>
             </dl>
           </article>
@@ -565,6 +569,10 @@
           <details class="reveal">
             <summary>インターネット接続は必要ですか</summary>
             <p>ダウンロードと更新の確認の時以外は必要ありません。PC どうしは Bluetooth と Wi-Fi Direct で直接つながり、クラウドもルーターも経由しません (初期設定では、同じルーターの Wi-Fi / LAN につながっていてもその経路は使いません)。</p>
+          </details>
+          <details class="reveal">
+            <summary>離れた場所 (別ネットワーク) の PC にも送れますか</summary>
+            <p>はい、設定画面の「共有フォルダ連携」を使うことで可能です (初期設定は OFF)。パソコン版 Google ドライブなどの同期共有フォルダと共通の合言葉を指定すると、離れた PC 同士でも安全に送受信できます。ファイルはこの PC の中で AES-256-GCM 暗号化をしてからフォルダへ置くため、クラウド側に中身を読まれることはありません。相手が PC を閉じている間に送っておき、相手が次に PC を開いた時に自動で受け取ることもできます。</p>
           </details>
           <details class="reveal">
             <summary>相手の PC にもインストールが必要ですか</summary>
@@ -667,7 +675,7 @@
     </div>
   </footer>
 
-  <script src="main.js?v=1.6.8"></script>
+  <script src="main.js?v=1.7.1"></script>
 </body>
 
 </html>
