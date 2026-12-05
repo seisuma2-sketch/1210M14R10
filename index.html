@@ -15,7 +15,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
   <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-  <link rel="stylesheet" href="style.css?v=1.7.5">
+  <link rel="stylesheet" href="style.css?v=1.7.6">
 </head>
 
 <body>
@@ -62,7 +62,7 @@
             </svg></a>
         </div>
         <p class="hero-meta reveal">Windows 10 (2004 以降) / Windows 11 | 64 ビット | バージョン <span class="mono"
-            data-version>1.7.5</span></p>
+            data-version>1.7.6</span></p>
       </div>
     </section>
 
@@ -493,15 +493,15 @@
               </div>
               <div>
                 <dt>バージョン</dt>
-                <dd class="mono" data-version>1.7.5</dd>
+                <dd class="mono" data-version>1.7.6</dd>
               </div>
               <div>
                 <dt>サイズ</dt>
-                <dd class="mono" id="dlSizeStandard">73.1 MB (76,682,742 バイト)</dd>
+                <dd class="mono" id="dlSizeStandard">73.1 MB (76,683,807 バイト)</dd>
               </div>
               <div>
                 <dt>SHA-256</dt>
-                <dd class="mono hash" id="dlHashStandard">9104befcbc13378bd92592f25f99d6b76689f3d7be646c00fa573bee594144a3</dd>
+                <dd class="mono hash" id="dlHashStandard">ee5c7a4acf9db9d21b9879d9c94e622752a70b65bb9bcf6db3040323ae43a73e</dd>
               </div>
             </dl>
           </article>
@@ -529,15 +529,15 @@
               </div>
               <div>
                 <dt>バージョン</dt>
-                <dd class="mono" data-version>1.7.5</dd>
+                <dd class="mono" data-version>1.7.6</dd>
               </div>
               <div>
                 <dt>サイズ</dt>
-                <dd class="mono" id="dlSizeGesture">178.4 MB (187,026,190 バイト)</dd>
+                <dd class="mono" id="dlSizeGesture">178.4 MB (187,027,294 バイト)</dd>
               </div>
               <div>
                 <dt>SHA-256</dt>
-                <dd class="mono hash" id="dlHashGesture">2610b39588746dfb023c919cf1150e27cdbc2046db62bab48005bb3891cca907</dd>
+                <dd class="mono hash" id="dlHashGesture">e33ba9814d02e17a8c468713fde93e7a83d8aaf13c5c33cab42a53dc69397124</dd>
               </div>
             </dl>
           </article>
@@ -558,6 +558,45 @@
           <p>このインストーラーにはまだコード署名がないため、初回に Microsoft Defender SmartScreen の確認画面が出ることがあります。「詳細情報」を押し、「実行」を選ぶとインストールが始まります。
           </p>
         </div>
+      </div>
+    </section>
+
+    <!-- 8.5. Release Notes -->
+    <section class="section white" id="releases">
+      <div class="wrap narrow">
+        <h2 class="h2 reveal">リリースノート</h2>
+        <div class="faq">
+          <details class="reveal" open>
+            <summary>v1.7.6 (2026-12-05) — 13色テーマ連動の超軽量静止グラデーション背景</summary>
+            <p>・フル画面の背景に、13 色のカラーテーマと 3 つの UI テーマ (ダーク / ライト / ミュートスレート) に連動する静止グラデーション背景を追加しました。<br>
+            ・Freeze 済みのキャッシュを再利用するため、描画負荷や待機電力 (0.02W) を増やさずに質感を向上しています。</p>
+          </details>
+          <details class="reveal">
+            <summary>v1.7.5 (2026-12-05) — 設定ボタンが開けない不具合の修正・信頼済みPC保存の改善</summary>
+            <p>・タイトルバー上の通常クリック時にマウスキャプチャが解除されて設定ボタン (⚙) 等が開けなくなるバグを修正し、クリックとドラッグ並び替えの両方が安定して動くようにしました。<br>
+            ・信頼済み PC 一覧 (trusted_peers.json) の読み込みと保存の競合によるアクセス拒否エラーを解消しました。</p>
+          </details>
+          <details class="reveal">
+            <summary>v1.7.4 (2026-12-05) — 右クリックメニューに「アプリを再起動」を追加</summary>
+            <p>・ミニカプセル / フローティングオーブ / 3連リングの右クリックメニューに「アプリを再起動」を追加しました。<br>
+            ・タイトルバーのドラッグ誤判定しきい値を緩和し、実際に順番が入れ替わった時だけクリックを抑止するよう改善しました。</p>
+          </details>
+          <details class="reveal">
+            <summary>v1.7.3 (2026-12-05) — 高速並列転送・学校 Wi-Fi 対策・セキュリティ強化・タイトルバー並び替え</summary>
+            <p>・4 本並列マルチストリーム TCP 転送と TCP レジューム、Wi-Fi Direct 15 秒キープアライブ、5GHz 誘導により転送速度と安定性を大幅に向上しました。<br>
+            ・学校などの AP 分離 Wi-Fi 環境でも待たされないスマート LAN 探索 (500ms＋AP 分離キャッシュ＋即座の Wi-Fi Direct フォールバック) を導入しました。<br>
+            ・初回ペアリング時の 6 桁確認コード (SAS) 照合、SharedBox の DPAPI 暗号化と承認ガード、RFCOMM ファイル転送の E2EE と SHA-256 検証を実装しました。<br>
+            ・タイトルバーの設定ボタンを歯車アイコン (⚙) に変更し、左ドラッグでの並び替えと日本語リリースノート画面を追加しました。</p>
+          </details>
+          <details class="reveal">
+            <summary>v1.7.2 / v1.7.1 (2026-12-04) — 設定画面の2ペイン化・共有フォルダ連携</summary>
+            <p>・基本設定を「左でカテゴリを選び、右に設定を表示する 2 ペイン構成」へ刷新し、タイトルバー右上のボタンを個別に追加できるようにしました。<br>
+            ・パソコン版 Google ドライブ等の共有フォルダを介して離れた PC 同士でも AES-256-GCM 暗号化送受信できる「共有フォルダ連携」を追加しました。</p>
+          </details>
+        </div>
+        <p class="reveal" style="margin-top: 20px; text-align: center;">
+          <a href="https://github.com/seisuma2-sketch/1210M14R10/releases" target="_blank" rel="noopener">GitHub Releases ですべてのリリースノートを見る →</a>
+        </p>
       </div>
     </section>
 
@@ -675,7 +714,7 @@
     </div>
   </footer>
 
-  <script src="main.js?v=1.7.5"></script>
+  <script src="main.js?v=1.7.6"></script>
 </body>
 
 </html>
