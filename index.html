@@ -15,7 +15,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
   <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-  <link rel="stylesheet" href="style.css?v=1.8.0">
+  <link rel="stylesheet" href="style.css?v=1.8.1">
 </head>
 
 <body>
@@ -62,7 +62,7 @@
             </svg></a>
         </div>
         <p class="hero-meta reveal">Windows 10 (2004 以降) / Windows 11 | 64 ビット | バージョン <span class="mono"
-            data-version>1.8.0</span></p>
+            data-version>1.8.1</span></p>
       </div>
     </section>
 
@@ -493,7 +493,7 @@
               </div>
               <div>
                 <dt>バージョン</dt>
-                <dd class="mono" data-version>1.8.0</dd>
+                <dd class="mono" data-version>1.8.1</dd>
               </div>
               <div>
                 <dt>サイズ</dt>
@@ -529,7 +529,7 @@
               </div>
               <div>
                 <dt>バージョン</dt>
-                <dd class="mono" data-version>1.8.0</dd>
+                <dd class="mono" data-version>1.8.1</dd>
               </div>
               <div>
                 <dt>サイズ</dt>
@@ -567,6 +567,12 @@
         <h2 class="h2 reveal">リリースノート</h2>
         <div class="faq">
           <details class="reveal" open>
+            <summary>v1.8.1 (2026-12-09) — Wi-Fi Direct 昇格完了までの送信ガード・待機ローディング・接続相手切り替えの安定化</summary>
+            <p>・接続してから Wi-Fi Direct 等の高速経路へ昇格して安定するまでファイル送信をガードし、早すぎる送信による失敗を防止しました。<br>
+            ・昇格待機中および接続相手の切り替え中に軽量ローディングアニメーションを表示します (完了と同時に自動停止、待機電力への影響なし)。<br>
+            ・別の相手へ切り替える処理を直列化 (切断完了・整定待ち・セッション世代管理・連打防止) し、相手切り替え時の接続安定性を大幅に向上しました。</p>
+          </details>
+          <details class="reveal">
             <summary>v1.8.0 (2026-12-07) — ZIP 解凍ローディングアニメーション・設定画面の横断検索 (検索例・候補表示) 追加</summary>
             <p>・ZIP 解凍中に回転リング・展開ファイル数・進捗バーを表示する軽量ローディングウィンドウを追加しました (解凍終了と同時に自動停止、待機電力への影響なし)。<br>
             ・設定画面の「外観と表示」から ZIP 解凍ローディング表示の ON / OFF を切り替えられるようにしました。<br>
@@ -737,7 +743,7 @@
     </div>
   </footer>
 
-  <script src="main.js?v=1.8.0"></script>
+  <script src="main.js?v=1.8.1"></script>
 </body>
 
 </html>
