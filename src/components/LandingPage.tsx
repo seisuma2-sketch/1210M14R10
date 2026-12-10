@@ -289,7 +289,7 @@ export default function LandingPage() {
         <div className="nav-inner">
           <a className="nav-brand" href="#top">
             <img src="assets/favicon-64.png" alt="" width={22} height={22} />
-            <span>1210M14R10</span>
+            <span>Xedro</span>
           </a>
           <nav className="nav-links" aria-label="ページ内">
             {NAV_ITEMS.map((item) => (
@@ -313,7 +313,7 @@ export default function LandingPage() {
         <section className="hero dark" id="top">
           <div className="hero-glow" aria-hidden="true" />
           <div className="hero-inner">
-            <p className="eyebrow reveal">1210M14R10 for Windows</p>
+            <p className="eyebrow reveal">Xedro for Windows</p>
             <h1 className="hero-title reveal">
               手のひとふりで、
               <br />
@@ -1059,7 +1059,7 @@ export default function LandingPage() {
             <img
               className="dl-icon reveal"
               src="assets/icon-512.png"
-              alt="1210M14R10 のアイコン"
+              alt="Xedro のアイコン"
               width={144}
               height={144}
             />
@@ -1373,7 +1373,7 @@ export default function LandingPage() {
               <details className="reveal">
                 <summary>相手の PC にもインストールが必要ですか</summary>
                 <p>
-                  はい。送る側と受け取る側の両方に 1210M14R10 をインストールし、Bluetooth を有効にしてください。受け取る側の PC ではカメラは起動しません。
+                  はい。送る側と受け取る側の両方に Xedro をインストールし、Bluetooth を有効にしてください。受け取る側の PC ではカメラは起動しません。
                 </p>
               </details>
               <details className="reveal">
@@ -1427,7 +1427,7 @@ export default function LandingPage() {
               <details className="reveal">
                 <summary>アンインストールするには</summary>
                 <p>
-                  Windows の「設定」から「アプリ」、「インストールされているアプリ」を開き、1210M14R10 の「アンインストール」を選んでください。
+                  Windows の「設定」から「アプリ」、「インストールされているアプリ」を開き、Xedro の「アンインストール」を選んでください。
                 </p>
               </details>
             </div>
@@ -1469,7 +1469,7 @@ export default function LandingPage() {
                   2 台の Windows PC の間で、マウス・キーボード・クリップボードを共有する仮想 KVM コンパニオンです。6 桁の PIN と HMAC-SHA256 で通信を認証し、1210M14R10 が起動していれば、画面の端へファイルを落とすだけで転送とカーソルの移動が連動します。
                 </p>
                 <p className="series-meta">
-                  Windows 10 / 11 (x64) | ポータブル版 (インストール不要) | 1210M14R10 とは別のアプリです
+                  Windows 10 / 11 (x64) | ポータブル版 (インストール不要) | Xedro とは別のアプリです
                 </p>
                 <a
                   className="link series-link"
@@ -1494,7 +1494,7 @@ export default function LandingPage() {
           <div className="footer-top">
             <a className="nav-brand nav-brand-ink" href="#top">
               <img src="assets/favicon-64.png" alt="" width={22} height={22} />
-              <span>1210M14R10</span>
+              <span>Xedro</span>
             </a>
             <div className="footer-links">
               <a
@@ -1521,7 +1521,7 @@ export default function LandingPage() {
             消費電力はアプリ単体の推定値で、PC の構成や使い方によって異なります。Windows は Microsoft Corporation の商標です。同梱コンポーネントのライセンスはインストール先の THIRD_PARTY_NOTICES.txt を参照してください。
           </p>
           <p className="footer-copy">
-            Copyright <span id="year">{year}</span> 1210M14R10. All rights reserved.
+            Copyright <span id="year">{year}</span> Xedro. All rights reserved.
           </p>
         </div>
       </footer>
