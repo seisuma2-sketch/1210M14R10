@@ -252,7 +252,7 @@ ol, ul { list-style: none; }
 
 /* ---------- Power ---------- */
 #power { background: radial-gradient(ellipse 80% 50% at 50% 0%, rgba(56, 189, 248, 0.12), transparent 70%), var(--black); }
-.h-giant { font-size: clamp(88px, 17vw, 200px); line-height: 1; background: linear-gradient(180deg, #E0F2FE 0%, #7DD3FC 55%, #4D7C0F 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.h-giant { font-size: clamp(88px, 17vw, 200px); line-height: 1; background: linear-gradient(180deg, #FFFFFF 0%, #BAE6FD 32%, #38BDF8 66%, #818CF8 100%); -webkit-background-clip: text; background-clip: text; color: transparent; filter: drop-shadow(0 12px 36px rgba(56, 189, 248, 0.32)); }
 .stats { margin-top: 96px; display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid rgba(255, 255, 255, 0.12); }
 .stat { padding: 36px 0 0; text-align: center; }
 .stat + .stat { border-left: 1px solid rgba(255, 255, 255, 0.12); }
