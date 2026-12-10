@@ -17,16 +17,16 @@ export const metadata: Metadata = {
     description: '掴んで、溜めて、解放。ケーブルもルーターも要らない近接 P2P 転送。待機 0.02 W。',
     images: [
       {
-        url: 'https://seisuma2-sketch.github.io/1210M14R10/assets/icon-1024.png',
+        url: 'https://seisuma2-sketch.github.io/1210M14R10/assets/icon-1024.png?v=xedro',
       },
     ],
   },
   icons: {
     icon: [
-      { url: 'assets/favicon-32.png', sizes: '32x32', type: 'image/png' },
-      { url: 'assets/favicon-64.png', sizes: '64x64', type: 'image/png' },
+      { url: 'assets/favicon-32.png?v=xedro', sizes: '32x32', type: 'image/png' },
+      { url: 'assets/favicon-64.png?v=xedro', sizes: '64x64', type: 'image/png' },
     ],
-    apple: 'assets/apple-touch-icon.png',
+    apple: 'assets/apple-touch-icon.png?v=xedro',
   },
 };
 

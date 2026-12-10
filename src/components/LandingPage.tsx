@@ -288,7 +288,7 @@ export default function LandingPage() {
       <header className={`nav${isScrolled ? ' is-scrolled' : ''}`} id="nav">
         <div className="nav-inner">
           <a className="nav-brand" href="#top">
-            <img src="assets/favicon-64.png" alt="" width={22} height={22} />
+            <img src="assets/favicon-64.png?v=xedro" alt="" width={22} height={22} />
             <span>Xedro</span>
           </a>
           <nav className="nav-links" aria-label="ページ内">
@@ -329,7 +329,7 @@ export default function LandingPage() {
             <div className="hero-icon reveal" aria-hidden="true">
               <div className="orbit orbit-1" />
               <div className="orbit orbit-2" />
-              <img src="assets/icon-512.png" alt="" width={240} height={240} />
+              <img src="assets/icon-512.png?v=xedro" alt="" width={240} height={240} />
             </div>
             <div className="cta reveal">
               <a className="pill" href="#download">
@@ -1058,7 +1058,7 @@ export default function LandingPage() {
           <div className="wrap center">
             <img
               className="dl-icon reveal"
-              src="assets/icon-512.png"
+              src="assets/icon-512.png?v=xedro"
               alt="Xedro のアイコン"
               width={144}
               height={144}
@@ -1493,7 +1493,7 @@ export default function LandingPage() {
         <div className="wrap">
           <div className="footer-top">
             <a className="nav-brand nav-brand-ink" href="#top">
-              <img src="assets/favicon-64.png" alt="" width={22} height={22} />
+              <img src="assets/favicon-64.png?v=xedro" alt="" width={22} height={22} />
               <span>Xedro</span>
             </a>
             <div className="footer-links">
