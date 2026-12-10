@@ -11,7 +11,7 @@ interface EditionInfo {
   url: string;
 }
 
-const DEFAULT_VERSION = '1.8.1';
+const DEFAULT_VERSION = '1.8.3';
 
 const DEFAULT_EDITIONS: Record<EditionKey, EditionInfo> = {
   standard: {
@@ -1209,6 +1209,28 @@ export default function LandingPage() {
             <h2 className="h2 reveal">リリースノート</h2>
             <div className="faq">
               <details className="reveal" open>
+                <summary>
+                  v1.8.3 (2026-12-10) — 3連リングHUD・ミニカプセルのテーマカラー連動グラデーションUI刷新・Copilotキー誤反応の解消
+                </summary>
+                <p>
+                  ・3連リングHUDのUIを刷新し、テーマカラーに連動する深いグラデーション背景・二重リング＆グラス円盤・角丸グラス調アイコンボタン・ヒントバーを採用しました (待機電力 0.02W 維持)。
+                  <br />
+                  ・ミニカプセルの背景および操作ピルも、選択中のカラーテーマに連動したグラデーションとグラス調ピルへ刷新しました。
+                  <br />
+                  ・Copilot キー (Win + Shift + F23) を押した際に 3 連リング HUD が反応しないように修正しました。
+                </p>
+              </details>
+              <details className="reveal">
+                <summary>
+                  v1.8.2 (2026-12-09) — 送信デッキ・イベントログ・システム稼働ステータスの日本語 / 日英ハイブリッド / 英語表示切り替えを追加
+                </summary>
+                <p>
+                  ・送信デッキ、イベントログ、システム稼働ステータスの表示を分かりやすい日本語に対応しました。
+                  <br />
+                  ・設定画面の「外観と表示」に「詳細・ログの表示言語」を追加し、「日本語 (既定)」「ハイブリッド (日英)」「英語 (詳細)」の 3 モードをリアルタイムに切り替えできるようにしました。
+                </p>
+              </details>
+              <details className="reveal">
                 <summary>
                   v1.8.1 (2026-12-09) — Wi-Fi Direct 昇格完了までの送信ガード・待機ローディング・接続相手切り替えの安定化
                 </summary>
