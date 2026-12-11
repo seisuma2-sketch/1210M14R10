@@ -16,16 +16,16 @@ const DEFAULT_VERSION = '1.0.0';
 
 const DEFAULT_EDITIONS: Record<EditionKey, EditionInfo> = {
   standard: {
-    file: '1210M14R10-win-Setup.exe',
-    size: '73.1 MB (76,699,915 バイト)',
-    hash: 'fef4b11cb19462145323cb34e1ce3578e71e475f7e79c3f57de8a3fb28dbf03e',
-    url: 'https://github.com/seisuma2-sketch/1210M14R10/releases/latest/download/1210M14R10-win-Setup.exe',
+    file: 'Xedro-win-Setup.exe',
+    size: '73.2 MB (76,790,979 バイト)',
+    hash: '3f1247a42e7f4e47b8620b59a4e1e1c942fd46c971112a3c3873b2c2ae42009d',
+    url: 'https://github.com/seisuma2-sketch/1210M14R10/releases/latest/download/Xedro-win-Setup.exe',
   },
   gesture: {
-    file: '1210M14R10-win-gesture-Setup.exe',
-    size: '178.4 MB (187,043,369 バイト)',
-    hash: 'c96f3ce6bee937a8894776fa41cba6ad0c9c759ce79242257fbdc4841b95dc2d',
-    url: 'https://github.com/seisuma2-sketch/1210M14R10/releases/latest/download/1210M14R10-win-gesture-Setup.exe',
+    file: 'Xedro-win-gesture-Setup.exe',
+    size: '178.5 MB (187,134,342 バイト)',
+    hash: 'dfbf686a90e277986ff920362d43485268ff5de2069d393bb9aa1b3ac760951a',
+    url: 'https://github.com/seisuma2-sketch/1210M14R10/releases/latest/download/Xedro-win-gesture-Setup.exe',
   },
 };
 
