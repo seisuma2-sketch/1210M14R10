@@ -329,8 +329,14 @@ export default function LandingPage() {
               写真もファイルも、近くの PC へそのまま届けます。
             </p>
             <div className="hero-icon reveal" aria-hidden="true">
+              <div className="xenon-aura" />
+              <div className="xenon-halo" />
               <div className="orbit orbit-1" />
               <div className="orbit orbit-2" />
+              <div className="orbit-tilt orbit-tilt-1">
+                <span className="orbit-spark" />
+              </div>
+              <div className="orbit-tilt orbit-tilt-2" />
               <img src="assets/icon-512.png?v=xedro" alt="" width={240} height={240} />
             </div>
             <div className="cta reveal">
@@ -1321,60 +1327,6 @@ export default function LandingPage() {
                 </p>
               </details>
             </div>
-          </div>
-        </section>
-
-        {/* 12. 1210 series */}
-        <section className="section dark series" id="series" aria-labelledby="seriesTitle">
-          <div className="wrap center">
-            <p className="eyebrow reveal">1210 シリーズ</p>
-            <h2 className="h2 series-heading reveal" id="seriesTitle">
-              もう 1 台の PC も、
-              <br className="br-sp" />
-              手元のように。
-            </h2>
-          </div>
-          <div className="wrap">
-            <article className="series-card reveal">
-              <div className="series-art" aria-hidden="true">
-                <svg viewBox="0 0 200 120">
-                  <rect className="sa-screen" x="6" y="18" width="80" height="54" rx="6" />
-                  <path className="sa-stand" d="M34 88h24M46 72v16" />
-                  <rect className="sa-screen" x="114" y="18" width="80" height="54" rx="6" />
-                  <path className="sa-stand" d="M142 88h24M154 72v16" />
-                  <path className="sa-link" d="M90 45H110" />
-                  <path className="sa-cursor" d="M124 30l0 22l6 -6l4 9l4 -2l-4 -9l8 0z" />
-                  <rect className="sa-key" x="24" y="98" width="44" height="12" rx="3" />
-                  <rect className="sa-key" x="132" y="98" width="44" height="12" rx="3" />
-                </svg>
-              </div>
-              <div className="series-copy">
-                <p className="series-name mono">1210-CrossCursor</p>
-                <h3 className="series-title">
-                  マウスもキーボードも、
-                  <br />
-                  2 台の PC をまたいで。
-                </h3>
-                <p className="series-text">
-                  2 台の Windows PC の間で、マウス・キーボード・クリップボードを共有する仮想 KVM コンパニオンです。6 桁の PIN と HMAC-SHA256 で通信を認証し、1210M14R10 が起動していれば、画面の端へファイルを落とすだけで転送とカーソルの移動が連動します。
-                </p>
-                <p className="series-meta">
-                  Windows 10 / 11 (x64) | ポータブル版 (インストール不要) | Xedro とは別のアプリです
-                </p>
-                <a
-                  className="link series-link"
-                  href="https://seisuma2-sketch.github.io/1210-CrossCursor/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  1210-CrossCursor のページを見る{' '}
-                  <svg className="chev" viewBox="0 0 8 14" aria-hidden="true">
-                    <path d="M1 1l6 6-6 6" />
-                  </svg>
-                  <span className="visually-hidden"> (新しいタブで開きます)</span>
-                </a>
-              </div>
-            </article>
           </div>
         </section>
       </main>
