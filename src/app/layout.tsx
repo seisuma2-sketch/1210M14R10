@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     description: '掴んで、溜めて、解放。ケーブルもルーターも要らない近接 P2P 転送。待機 0.02 W。',
     images: [
       {
-        url: 'https://seisuma2-sketch.github.io/1210M14R10/assets/icon-1024.png?v=xedro',
+        url: 'https://seisuma2-sketch.github.io/Xedro/assets/icon-1024.png?v=xedro',
       },
     ],
   },

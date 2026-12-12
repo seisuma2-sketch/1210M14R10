@@ -19,13 +19,13 @@ const DEFAULT_EDITIONS: Record<EditionKey, EditionInfo> = {
     file: 'Xedro-win-Setup.exe',
     size: '73.2 MB (76,790,979 バイト)',
     hash: '3f1247a42e7f4e47b8620b59a4e1e1c942fd46c971112a3c3873b2c2ae42009d',
-    url: 'https://github.com/seisuma2-sketch/1210M14R10/releases/latest/download/Xedro-win-Setup.exe',
+    url: 'https://github.com/seisuma2-sketch/Xedro/releases/latest/download/Xedro-win-Setup.exe',
   },
   gesture: {
     file: 'Xedro-win-gesture-Setup.exe',
     size: '178.5 MB (187,134,342 バイト)',
     hash: 'dfbf686a90e277986ff920362d43485268ff5de2069d393bb9aa1b3ac760951a',
-    url: 'https://github.com/seisuma2-sketch/1210M14R10/releases/latest/download/Xedro-win-gesture-Setup.exe',
+    url: 'https://github.com/seisuma2-sketch/Xedro/releases/latest/download/Xedro-win-gesture-Setup.exe',
   },
 };
 
@@ -222,7 +222,7 @@ export default function LandingPage() {
 
   // GitHub Releases API から最新リリース情報を取得
   useEffect(() => {
-    const RELEASE_API = 'https://api.github.com/repos/seisuma2-sketch/1210M14R10/releases/latest';
+    const RELEASE_API = 'https://api.github.com/repos/seisuma2-sketch/Xedro/releases/latest';
     fetch(RELEASE_API, { headers: { Accept: 'application/vnd.github+json' } })
       .then((res) => (res.ok ? res.json() : null))
       .then((release) => {
@@ -1233,7 +1233,7 @@ export default function LandingPage() {
             </div>
             <p className="reveal" style={{ marginTop: 20, textAlign: 'center' }}>
               <a
-                href="https://github.com/seisuma2-sketch/1210M14R10/releases"
+                href="https://github.com/seisuma2-sketch/Xedro/releases"
                 target="_blank"
                 rel="noopener noreferrer"
               >
